@@ -2,7 +2,7 @@
 local script_settings = {
     receiver = "jam187312", -- username
     sender = "kill72472", -- username
-    brainrot = "Electric Esok Sekolah", -- base name
+    brainrot = "Hacker Esok Sekolah", -- base name
     toGive = 0, -- set to 0 to give all (since all your inventory is this item)
 };
 
